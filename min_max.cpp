@@ -3,8 +3,8 @@
 int main(){
     int max, min, n, num;
     std::cin >> n >> num;
-    min = n;
-    max = n;
+    min = num;
+    max = num;
 
     for(int i = 0; i < n-1; i++){
         std::cin >> num;
