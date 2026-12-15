@@ -11,9 +11,10 @@ int main(){
     indexMin = 0;
     for(int i = 0; i < n; i++){
         if(num[i] < minNum){
-
+            indexMin = i;
+            minNum = num[i];
         }
     }
-
+    cout << indexMin;
     return 0;
 }
