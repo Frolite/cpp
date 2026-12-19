@@ -10,10 +10,17 @@ int main(){
     for(int& x: num)
         cin >> x;
     int temp = num[0];
+    sortNum.push_back(temp);
+    int g = 0;
     for(int i = 0; i < n; i++){
-        if(sortNum[] == ){
-
+        if(sortNum[g] != num[i]){
+            sortNum.push_back(num[i]);
+            g++;
         }
+    }
+    cout << sortNum.size() << endl;
+    for(int x: sortNum){
+        cout << x << " ";
     }
     return 0;
 }
